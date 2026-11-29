@@ -10,6 +10,7 @@ Install once, then just ask your AI agent (Claude Code, Codex, Cursor…). 装�
 
 | | Repo | |
 |---|---|---|
+| ✅ | [moky-build-ai-games](https://github.com/MokyAI/moky-build-ai-games) | Build — requirements, starter, pre-flight check · 开发：规范、模板、发布前自检 |
 | ✅ | [moky-deploy-ai-games-free](https://github.com/MokyAI/moky-deploy-ai-games-free) | Free cloud deploy — host your game's files on Moky and get a shareable link · 免费云部署：把游戏文件交给平台托管，拿到可分享的游戏地址 |
 | ✅ | [moky-link-ai-games-free](https://github.com/MokyAI/moky-link-ai-games-free) | Free link — keep the game on your own site, plug it into Moky without code changes · 免费链接：游戏留在你自己的网站上，不改代码接入平台 |
 | ✅ | [moky-manage-my-games](https://github.com/MokyAI/moky-manage-my-games) | Manage your games — status, review, daily stats, updates, take-down · 管理我的游戏：状态、审核进度、每日数据、更新、下架 |
